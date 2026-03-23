@@ -6,7 +6,7 @@
 - [Overview](Overview)
 
 ### 프로젝트 관리
-- [기술 스택](Tech-Stack)
+- [기술 스택](Tech‐Stack)
 - [개발 일정](Development-Schedule)
 - [컨벤션](Convention)
 
