@@ -2,7 +2,7 @@
 
 프로젝트 전반의 설계, 개발 과정, 기술 선택, 장애 대응, 트러블 슈팅을 정리한 공간입니다.
 
-## Wiki 구성
+## 🏠Wiki 구성
 - [Overview](Overview)
 - [기술 스택](Tech-Stack)
 - [개발 일정](Development-Schedule)
