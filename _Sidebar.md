@@ -11,7 +11,7 @@
 - [📐 Convention](Convention)
 
 ### 🧠 기술 기록
-- [📒 Tech Decision](Tech-Decision)
+- [📒 Tech Decision](Tech‐Decision)
 - [🚨 TroubleShooting](TroubleShooting)
 
 ---
