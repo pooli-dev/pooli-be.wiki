@@ -4,7 +4,7 @@
 
 ### 📌 프로젝트 소개
 - [📝 Overview](Overview)
-- [🛠️ Tech Stack](Tech-Stack)
+- [🛠️ Tech Stack](Tech‐Stack)
 - [📅 Development Schedule](Development-Schedule)
 
 ### 🤝 협업 규칙
