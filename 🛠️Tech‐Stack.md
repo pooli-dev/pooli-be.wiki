@@ -1,14 +1,14 @@
 # 🛠️기술 스택
 
 ## 1. 전체 기술 스택 요약
-- Language:
-- Framework:
-- Database:
-- Cache / Message:
-- Infra:
-- Monitoring:
-- CI/CD:
-- Collaboration:
+- Language: Java 21
+- Framework: Spring boot 3
+- Database: MySQL, MongoDB
+- Cache / Message: Redis, Redis Stream
+- Infra: AWS EC2
+- Monitoring: GLP Stack
+- CI/CD: GithubActions , AWS CodeDeploy
+- Collaboration: Notion , Jira, Discord
 
 ## 2. Backend
 
